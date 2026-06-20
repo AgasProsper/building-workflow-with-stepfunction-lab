@@ -1,0 +1,11 @@
+# Presentation assets (not for public repo)
+*.pptx
+build_pptx.py
+Icon-package_*/
+Microsoft-PPTx-toolkits_*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
